@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Go go Critters</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div id="score">0 m</div>
+      <button id="mute" type="button" aria-label="Slå lyd fra">🔊</button>
+      <div id="best">Bedst: 0 m</div>
+    </div>
+    <div id="power-hud"></div>
+    <div id="overlay" class="visible cover">
+      <div class="cover-stage">
+        <div class="cover-bottom">
+          <h1 id="overlay-title" class="game-over-only">Du døde 💥</h1>
+          <p id="overlay-desc" class="game-over-only">0 meter.<br/>Tryk for at prøve igen.</p>
+          <button id="start">Start</button>
+          <button id="selected-critter" class="selected-critter" type="button">
+            <span class="avatar-slot"></span>
+            <span class="meta">
+              <span class="name"></span>
+              <span class="hint-small">Skift figur ›</span>
+            </span>
+          </button>
+          <p class="hint">Saml kropsdele · spring over forhindringer<br/><kbd>Space</kbd> = hop · <kbd>←</kbd> <kbd>→</kbd> = side til side</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="critter-overlay">
+      <div class="critter-panel">
+        <div class="critter-header">
+          <h2>Vælg din critter</h2>
+          <button id="critter-close" type="button" aria-label="Luk">✕</button>
+        </div>
+        <div id="picker"></div>
+      </div>
+    </div>
+
+    <div id="toast"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
